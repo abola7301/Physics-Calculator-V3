@@ -1,0 +1,188 @@
+/* MOBILE-FRIENDLY, CLEANED, RESPONSIVE VERSION OF YOUR CSS */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------------- HEADER ---------------- */
+#header {
+    background-color: #0C2B4E;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+#explain {
+    background-color: #0C2B4E;
+    padding: 20px;
+
+    height: 100%;
+    text-align: center;
+}
+
+#explain * {
+    color: white;
+}
+
+.my_btn {
+    flex: 1 1 100%;          /* full width on small screens */
+    color: white;
+    background-color: #1D546C;
+    border: 1px solid #6E8CFB;
+    padding: 10px;
+}
+
+.my_btn:hover {
+    background-color: #2f89b0;
+
+    border: 1px solid #6E8CFB;
+}
+
+.my_btn:active {
+    color: white;
+    background-color: #2f89b0 !important;
+    border: 1px solid #6E8CFB !important;
+    padding: 10px !important;
+}
+
+/* Desktop buttons layout */
+@media (min-width: 700px) {
+    .my_btn {
+        flex: 1 1 calc(16.66% - 5px);
+    }
+}
+
+/* ---------------- FOOTER ---------------- */
+#footer {
+    background-color: #53629E;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+/* ---------------- CALCULATOR LAYOUT ---------------- */
+#calculatorContainer {
+    display: flex;
+    flex-wrap: wrap;           /* stack on small screens */
+    gap: 10px;
+    padding: 10px;
+    background-color: #0C2B4E;
+    color: white;
+}
+
+.calculator {
+    flex: 1 1 300px;           /* responsive box */
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: clamp(16px, 2vw, 22px);
+    background-color: #1A3D64;
+}
+
+/* ---------------- TEXT INPUTS ---------------- */
+.textForm {
+    height: 55px;
+    background-color: #1D546C;
+    border-radius: 7px;
+    width: 100%;
+    font-size: clamp(16px, 2vw, 20px);
+}
+
+.datalistChoices {
+    margin-top: 5px;
+    border-radius: 7px;
+    background-color: #1D546C;
+    width: 100%;
+    height: 45px;
+    font-size: clamp(16px, 2vw, 18px);
+}
+
+.submitBtn {
+    width: 100%;
+    margin-top: 10px;
+    font-size: clamp(16px, 2vw, 20px);
+    color: black;
+
+    border: 2px solid black;
+
+    background-color: transparent;
+}
+
+.submitBtn:hover {
+    width: 100%;
+    margin-top: 10px;
+    font-size: clamp(16px, 2vw, 20px);
+
+    color: black;
+
+    border: 2px solid black;
+
+    background-color: #a6f5e2;
+}
+
+.submitBtn:active {
+    width: 100%;
+    margin-top: 10px;
+    font-size: clamp(16px, 2vw, 20px)!important;
+
+    color: black!important;
+
+    border: 2px solid black!important;
+
+    background-color: #a6f5e2!important;
+}
+
+/* ---------------- FORMULAS HEADER ---------------- */
+.physicsUnitDefinitionAndFormulas {
+    background-color: #0C2B4E;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: clamp(16px, 2vw, 22px);
+}
+
+/* ---------------- HORIZONTAL CALCULATOR (CONVERSION PAGE) ---------------- */
+#calculatorContainerForConversion {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    background-color: #0C2B4E;
+    color: white;
+}
+
+.calculatorHorizon {
+    flex: 1 1 300px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #0C2B4E;
+    font-size: clamp(16px, 2vw, 22px);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.calculatorHorizon form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.calculatorHorizon form label {
+    white-space: nowrap;
+}
